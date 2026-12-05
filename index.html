@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Denizler Otomotiv | Ticari Araç Silecek Sistemleri, Kayapa OSB Bursa</title>
+<meta name="description" content="Denizler Otomotiv: 1990'dan beri otobüs, kamyon, iş makinesi ve raylı araçlar için silecek sistemleri. Mekanizma, kol, süpürge ve motor; Kayapa OSB, Bursa.">
+<meta name="theme-color" content="#0d1720">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d1720'/%3E%3Cpath d='M5 26A21 21 0 0 1 27 26' fill='none' stroke='%23ffb21a' stroke-width='3'/%3E%3Cpath d='M16 26L9 10' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0d1720; --glass:#172633; --glass2:#203545; --frame:#26313a;
+  --bg:#eef0f1; --paper:#f8f9f9; --ink:#0d1720; --muted:#55606a; --line:rgb(13 23 32 / .14);
+  --amber:#ffb21a; --amber-ink:#0d1720; --rain:#9fc3dc; --sweep:rgb(255 178 26 / .16);
+  --sans:"Familjen Grotesk",system-ui,sans-serif; --mono:"Spline Sans Mono",ui-monospace,monospace;
+  --pad:clamp(16px,4vw,56px); --max:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+svg,canvas{display:block;max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgb(13 23 32 / .9);backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid rgb(255 255 255 / .08)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em;line-height:1}
+.brand small{display:block;font:500 10px var(--mono);letter-spacing:.12em;color:#9aa6b0;margin-top:4px}
+nav{display:flex;gap:24px;font-size:15px}
+nav a{text-decoration:none;color:#b7c0c8;transition:color .2s}
+nav a:hover{color:#fff}
+.tools{display:flex;gap:8px;align-items:center}
+.lang{height:36px;min-width:44px;border-radius:6px;border:1px solid rgb(255 255 255 / .25);background:transparent;color:#fff;font:600 12px var(--mono);cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:6px;background:var(--amber);color:var(--amber-ink);text-decoration:none;font-weight:700;font-size:16px;border:0;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:#ffc24d}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.btn.ghost:hover{background:rgb(255 255 255 / .08)}
+.btn.sm{min-height:36px;padding:0 14px;font-size:14px}
+@media (max-width:900px){nav{display:none}}
+@media (max-width:420px){.btn.sm .long{display:none}}
+
+/* hero */
+.hero{background:var(--night);color:#fff;padding:clamp(36px,6vw,80px) 0 clamp(40px,6vw,72px)}
+.hero-top{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(20px,4vw,64px);align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.eyebrow{color:var(--amber);margin-bottom:18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--amber)}
+h1{font-size:clamp(44px,7.4vw,104px);line-height:.92;letter-spacing:-.04em;font-weight:700}
+h1 em{font-style:normal;color:var(--amber)}
+.lead{color:#bcc6ce;font-size:clamp(17px,1.5vw,20px);margin-bottom:26px;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:900px){.hero-top{grid-template-columns:1fr}}
+
+/* windscreen */
+.cab{position:relative;background:var(--frame);border-radius:clamp(14px,2.4vw,34px) clamp(14px,2.4vw,34px) 8px 8px;padding:clamp(8px,1.2vw,16px);box-shadow:0 30px 60px -30px rgb(0 0 0 / .7),inset 0 1px 0 rgb(255 255 255 / .08)}
+.sign{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#07090b;border-radius:6px;padding:8px 14px;margin-bottom:clamp(8px,1.2vw,14px);font:600 clamp(11px,1.4vw,15px) var(--mono);letter-spacing:.16em;color:var(--amber);text-shadow:0 0 8px rgb(255 178 26 / .6);overflow:hidden;white-space:nowrap}
+.sign span:last-child{color:#ffcf73;opacity:.8}
+@media (max-width:520px){.sign span:last-child{display:none}}
+#screen{width:100%;aspect-ratio:2/1;border-radius:clamp(8px,1.6vw,22px) clamp(8px,1.6vw,22px) 4px 4px;background:var(--glass);touch-action:pan-y}
+.panel{display:grid;grid-template-columns:auto auto 1fr;gap:clamp(14px,2.4vw,36px);align-items:end;margin-top:18px;padding:18px 0 0;border-top:1px solid rgb(255 255 255 / .12)}
+.panel .mono{color:#8f9ba5;display:block;margin-bottom:8px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{min-height:40px;padding:0 14px;border-radius:6px;border:1px solid rgb(255 255 255 / .2);background:transparent;color:#dfe5ea;font:500 15px var(--sans);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.seg button:hover{border-color:rgb(255 255 255 / .5)}
+.seg button[aria-pressed="true"]{background:var(--amber);border-color:var(--amber);color:var(--amber-ink);font-weight:700}
+.seg.len button{min-width:52px;padding:0 10px;font-family:var(--mono);font-size:13px}
+.out{display:flex;gap:clamp(16px,3vw,40px);justify-content:flex-end;flex-wrap:wrap;text-align:right}
+.out b{display:block;font-size:clamp(28px,3.4vw,44px);line-height:1;letter-spacing:-.03em;font-weight:700;font-variant-numeric:tabular-nums}
+.out b small{font-size:.5em;color:#8f9ba5;font-weight:500}
+.note{color:#7f8b95;font-size:13.5px;margin-top:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.note label{display:flex;gap:8px;align-items:center;cursor:pointer;color:#b7c0c8}
+.note input{accent-color:var(--amber);width:18px;height:18px}
+@media (max-width:1000px){.panel{grid-template-columns:1fr 1fr}.out{grid-column:1/-1;justify-content:flex-start;text-align:left}}
+@media (max-width:620px){.panel{grid-template-columns:1fr}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+.stats div{padding:clamp(20px,3vw,34px) clamp(14px,2vw,28px)}
+.stats div + div{border-left:1px solid var(--line)}
+.stats b{display:block;font-size:clamp(30px,4vw,52px);letter-spacing:-.04em;line-height:1;font-weight:700}
+.stats span{color:var(--muted);font-size:14.5px}
+@media (max-width:760px){.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(3){border-left:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+
+/* sections */
+section{padding:clamp(64px,9vw,120px) 0;scroll-margin-top:64px}
+section + section{border-top:1px solid var(--line)}
+.head{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(16px,4vw,64px);margin-bottom:clamp(32px,5vw,60px);align-items:end}
+.head .mono{color:var(--muted);display:block;margin-bottom:14px}
+h2{font-size:clamp(34px,5vw,64px);line-height:.98;letter-spacing:-.035em;font-weight:700}
+.head p{color:var(--muted);max-width:36em}
+@media (max-width:860px){.head{grid-template-columns:1fr}}
+
+/* products */
+.prods{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.prod{background:var(--paper);padding:24px 20px 26px;display:flex;flex-direction:column;gap:12px;transition:background .25s}
+.prod:hover{background:#fff}
+.prod svg{width:100%;height:84px;color:var(--ink)}
+.prod h3{font-size:20px;letter-spacing:-.015em;line-height:1.15}
+.prod p{color:var(--muted);font-size:15px}
+@media (max-width:1000px){.prods{grid-template-columns:repeat(2,1fr)}.prod:last-child{grid-column:1/-1}}
+@media (max-width:520px){.prods{grid-template-columns:1fr}}
+.uses{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;align-items:center}
+.uses .mono{color:var(--muted);margin-right:6px}
+.uses span:not(.mono){padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:15px;background:var(--paper)}
+
+/* process */
+.track{display:grid;grid-template-columns:repeat(8,1fr);counter-reset:s;position:relative}
+.track::before{content:"";position:absolute;left:0;right:0;top:15px;height:2px;background:var(--line)}
+.track::after{content:"";position:absolute;left:0;top:15px;height:2px;width:100%;background:var(--amber);transform:scaleX(0);transform-origin:left;transition:transform 2.4s cubic-bezier(.3,.6,.2,1)}
+.track.on::after{transform:none}
+.track li{list-style:none;position:relative;z-index:1;padding:44px 14px 0 0}
+.track li::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:32px;height:32px;border-radius:50%;background:var(--bg);border:2px solid var(--ink);display:grid;place-items:center;font:600 13px var(--mono)}
+.track h3{font-size:17px;line-height:1.2;letter-spacing:-.01em;margin-bottom:6px}
+.track p{color:var(--muted);font-size:14px;line-height:1.45}
+@media (max-width:1000px){.track{grid-template-columns:1fr 1fr;row-gap:28px}.track::before,.track::after{display:none}}
+@media (max-width:520px){.track{grid-template-columns:1fr}}
+.formats{margin-top:36px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.formats .mono{color:var(--muted);margin-right:8px}
+.formats code{font:500 13px var(--mono);padding:4px 10px;background:var(--ink);color:#fff;border-radius:4px}
+
+/* in-house */
+.dark{background:var(--night);color:#fff}
+.dark .head p,.dark .head .mono{color:#a9b4bd}
+.shop{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgb(255 255 255 / .15)}
+.shop li{list-style:none;padding:24px 24px 28px 0;border-bottom:1px solid rgb(255 255 255 / .15)}
+.shop li:not(:nth-child(3n+1)){padding-left:24px;border-left:1px solid rgb(255 255 255 / .15)}
+.shop .mono{color:var(--amber)}
+.shop h3{font-size:22px;letter-spacing:-.02em;margin:10px 0 6px}
+.shop p{color:#a9b4bd;font-size:15px}
+@media (max-width:900px){.shop{grid-template-columns:1fr 1fr}.shop li:not(:nth-child(3n+1)){padding-left:0;border-left:0}.shop li:nth-child(even){padding-left:20px;border-left:1px solid rgb(255 255 255 / .15)}}
+@media (max-width:560px){.shop{grid-template-columns:1fr}.shop li:nth-child(even){padding-left:0;border-left:0}}
+
+/* why + timeline */
+.why{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px)}
+.reasons{display:grid;gap:26px}
+.reasons div{padding-left:20px;border-left:3px solid var(--amber)}
+.reasons h3{font-size:22px;letter-spacing:-.02em;margin-bottom:4px}
+.reasons p{color:var(--muted)}
+.tl{list-style:none;border-left:1px solid var(--line)}
+.tl li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:12px 0 12px 18px;position:relative}
+.tl li::before{content:"";position:absolute;left:-5px;top:20px;width:9px;height:9px;border-radius:50%;background:var(--ink)}
+.tl b{font:600 14px var(--mono);padding-top:3px}
+.tl span{color:var(--muted);font-size:15.5px}
+@media (max-width:860px){.why{grid-template-columns:1fr}}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,5vw,80px)}
+.facts{list-style:none;border-top:1px solid var(--line)}
+.facts li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.facts .mono{color:var(--muted);padding-top:4px}
+.facts a{text-decoration:none;font-size:18px;font-weight:600;overflow-wrap:anywhere}
+.facts a:hover{text-decoration:underline;text-decoration-color:var(--amber);text-decoration-thickness:2px}
+form{display:grid;gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:clamp(18px,3vw,32px)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,select,textarea{font:400 16px var(--sans);color:var(--ink);background:#fff;border:1px solid rgb(13 23 32 / .22);border-radius:6px;padding:11px 12px;width:100%;min-width:0}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--amber);outline-offset:0;border-color:var(--ink)}
+form small{color:var(--muted);font-size:13px}
+form .btn{justify-self:start;background:var(--ink);color:#fff}
+form .btn:hover{background:#1f3242}
+@media (max-width:860px){.contact{grid-template-columns:1fr}}
+@media (max-width:520px){.row2{grid-template-columns:1fr}.facts li{grid-template-columns:1fr;gap:2px}}
+
+footer{background:var(--night);color:#9aa6b0;padding:48px 0 80px}
+footer .big{font-size:clamp(40px,9vw,120px);font-weight:700;letter-spacing:-.05em;line-height:.9;color:#fff;margin-bottom:28px}
+footer .big em{font-style:normal;color:var(--amber)}
+footer .meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;border-top:1px solid rgb(255 255 255 / .12);padding-top:18px}
+
+.demo{position:fixed;right:12px;bottom:12px;z-index:50;background:var(--amber);color:var(--amber-ink);font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:7px 11px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px -6px rgb(0 0 0 / .45)}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.1,1),transform .8s cubic-bezier(.2,.7,.1,1)}
+.reveal.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}.track::after{transform:none}}
+</style>
+</head>
+<body>
+<a class="demo" href="#iletisim" title="Bu sayfa tanıtım amaçlı bir tasarım önerisidir">Tasarım önerisi</a>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Denizler Otomotiv, sayfa başı">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 27A23 23 0 0 1 29 27" fill="none" stroke="#ffb21a" stroke-width="3"/><path d="M16 27L8 9" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <span>Denizler<small>OTOMOTİV · DMS</small></span>
+    </a>
+    <nav aria-label="Ana menü"><a href="#urunler">Ürünler</a><a href="#proje">Proje süreci</a><a href="#uretim">Üretim</a><a href="#neden">Neden Denizler</a><a href="#iletisim">İletişim</a></nav>
+    <div class="tools">
+      <button class="lang" type="button" id="lang" aria-label="Switch to English">EN</button>
+      <a class="btn sm" href="tel:+902244932340"><span aria-hidden="true">☎</span><span class="long">0224 493 23 40</span><span class="sr">Telefonla arayın</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-top">
+        <div>
+          <p class="eyebrow mono" data-en="Commercial vehicle wiper systems · Bursa, since 1990">Ticari araç silecek sistemleri · Bursa, 1990'dan beri</p>
+          <h1 data-en="Clear view,<br><em>every sweep.</em>">Her süpürmede<br><em>açık görüş.</em></h1>
+        </div>
+        <div>
+          <p class="lead" data-en="Denizler designs and builds complete wiper systems for buses, trucks, agricultural and construction machinery, rail vehicles and boats: linkage, arm, blade and motor, made under one roof in Kayapa OSB.">Otobüs, kamyon, tarım ve iş makineleri, raylı araçlar ve tekneler için komple silecek sistemleri tasarlıyor ve üretiyoruz: mekanizma, kol, süpürge ve motor, Kayapa OSB'deki tesisimizde tek çatı altında.</p>
+          <div class="cta">
+            <a class="btn" href="#iletisim" data-en="Discuss your project →">Projenizi konuşalım →</a>
+            <a class="btn ghost" href="#urunler" data-en="Products">Ürün grupları</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cab">
+        <div class="sign" aria-hidden="true"><span id="signTxt">PANORAMİK · 80 CM</span><span>DMS · KAYAPA OSB</span></div>
+        <canvas id="screen" role="img" aria-label="Yağmurlu bir otobüs ön camında seçilen silecek sisteminin çalışmasını gösteren animasyon"></canvas>
+      </div>
+
+      <div class="panel" role="group" aria-label="Silecek sistemi simülasyonu">
+        <div>
+          <span class="mono" data-en="Wiper system">Silecek sistemi</span>
+          <div class="seg" id="sys"></div>
+        </div>
+        <div>
+          <span class="mono" data-en="Blade length">Süpürge boyu</span>
+          <div class="seg len" id="len"></div>
+        </div>
+        <div class="out" aria-live="polite">
+          <div><span class="mono" data-en="Wiped area">Silinen alan</span><b id="outArea">0,00<small> m²</small></b></div>
+          <div><span class="mono" data-en="Of the glass">Camın</span><b id="outPct">%0</b></div>
+        </div>
+      </div>
+      <div class="note">
+        <span id="sysDesc"></span>
+        <label><input type="checkbox" id="showArea" checked> <span data-en="Show wiped area">Silinen alanı göster</span></label>
+      </div>
+      <p class="note" data-en="Illustrative geometry on a 2.4 × 1.2 m bus windscreen. Real systems are designed to each vehicle's glass and approval specs.">Örnek geometri, 2,4 × 1,2 m otobüs ön camı üzerinde. Gerçek sistemler her aracın camına ve şartnamesine göre tasarlanır.</p>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="reveal"><b>1990</b><span>Kuruluş yılı, Bursa</span></div>
+    <div class="reveal"><b>6.500 m²</b><span>Kapalı üretim alanı, Kayapa</span></div>
+    <div class="reveal"><b>100.000</b><span>Araçlık yıllık silecek kapasitesi</span></div>
+    <div class="reveal"><b>13</b><span>Ülkeye ihracat</span></div>
+  </div>
+
+  <section id="urunler">
+    <div class="wrap">
+      <div class="head reveal"><div><span class="mono">Ürün grupları</span><h2>Camdan motora,<br>sistemin tamamı.</h2></div><p>Ana sanayi için araç bazında tasarlanan sistemlerin yanında, yedek parça pazarına da tek tek bileşen sunuyoruz. Tüm ürünler DMS markasıyla çıkar.</p></div>
+      <div class="prods">
+        <article class="prod reveal">
+          <svg viewBox="0 0 200 84" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><circle cx="30" cy="60" r="9"/><circle cx="170" cy="60" r="9"/><circle cx="100" cy="30" r="9"/><path d="M38 56L92 34M108 34L162 56" /><path d="M30 60h140" stroke-dasharray="4 6"/></svg>
+          <h3>Silecek mekanizması</h3><p>Motor hareketini kollara taşıyan bağlantı çubukları, miller ve yataklar.</p>
+        </article>
+        <article class="prod reveal">
+          <svg viewBox="0 0 200 84" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><circle cx="24" cy="68" r="10"/><path d="M32 62L176 14"/><path d="M40 70L178 22" stroke-width="2"/><path d="M60 58c6-14 14-18 22-20" stroke-width="2"/></svg>
+          <h3>Silecek kolu</h3><p>Darbe, UV ve korozyona karşı toz boyalı kollar; tek kol ve pantograf tipleri.</p>
+        </article>
+        <article class="prod reveal">
+          <svg viewBox="0 0 200 84" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M12 56h176"/><path d="M12 62h176" stroke-width="5"/><path d="M30 56l30-18h80l30 18M60 38l20-10h40l20 10"/><circle cx="100" cy="28" r="4"/></svg>
+          <h3>Silecek süpürgesi</h3><p>Kendi formülümüzle vulkanize edilen silecek lastiği ve taşıyıcı gövde.</p>
+        </article>
+        <article class="prod reveal">
+          <svg viewBox="0 0 200 84" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><rect x="40" y="22" width="90" height="44" rx="10"/><path d="M130 34h22v20h-22M58 22v44M72 22v44"/><circle cx="168" cy="44" r="8"/></svg>
+          <h3>Silecek motoru</h3><p>Sistemle birlikte eşleştirilen tahrik motoru; tek ve çift motorlu düzenler.</p>
+        </article>
+        <article class="prod reveal">
+          <svg viewBox="0 0 200 84" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M50 16h60v56H50z"/><path d="M50 30h60" stroke-dasharray="5 5"/><path d="M110 60h30c14 0 14-26 30-26h18"/><path d="M188 28v12"/></svg>
+          <h3>Su deposu ve tesisatı</h3><p>Cam yıkama deposu, pompa bağlantısı ve fıskiye hattı.</p>
+        </article>
+      </div>
+      <div class="uses reveal"><span class="mono">Kullanıldığı araçlar</span><span>Otobüs</span><span>Midibüs ve minibüs</span><span>Kamyon ve kamyonet</span><span>Tarım makineleri, traktör</span><span>İş ve inşaat makineleri</span><span>Tren ve raylı sistemler</span><span>Yat ve tekne</span><span>Kabin üreticileri</span></div>
+    </div>
+  </section>
+
+  <section id="proje">
+    <div class="wrap">
+      <div class="head reveal"><div><span class="mono">Ana sanayi ile proje süreci</span><h2>Araç çizim<br>masasındayken başlarız.</h2></div><p>Üretimimizin büyük kısmı ana sanayi projeleri. Tasarım ekibimiz araç henüz tasarım aşamasındayken projeye katılır ve silecek sistemini o araca göre tasarlar, test eder, üretir.</p></div>
+      <ol class="track" id="track">
+        <li><h3>Şartname</h3><p>Müşteri beklentileri ve teknik şartların netleşmesi.</p></li>
+        <li><h3>CAD verisi</h3><p>Araç ve cam datasının müşteriden alınması.</p></li>
+        <li><h3>Tasarım ve simülasyon</h3><p>Sistemin 3B tasarımı, süpürme alanının simülasyonu.</p></li>
+        <li><h3>Tasarım onayı</h3><p>Çözümün müşteriyle birlikte onaylanması.</p></li>
+        <li><h3>Kalıp ve aparat</h3><p>Gerekli parça, kalıp ve fikstürlerin üretimi.</p></li>
+        <li><h3>Ömür testleri</h3><p>Dayanıklılık testleri ve sonuçların paylaşılması.</p></li>
+        <li><h3>Teknik resim</h3><p>Nihai teknik resimlerin onayı.</p></li>
+        <li><h3>Seri üretim</h3><p>Montaj hattından paketli, sevke hazır sistem.</p></li>
+      </ol>
+      <div class="formats reveal"><span class="mono">Çalıştığımız veri formatları</span><code>dxf</code><code>dwg</code><code>igs</code><code>step</code><code>x_t</code><code>catpart</code><code>catproduct</code></div>
+    </div>
+  </section>
+
+  <section id="uretim" class="dark">
+    <div class="wrap">
+      <div class="head reveal"><div><span class="mono">Üretim</span><h2>Sac levhadan<br>lastik dudağa.</h2></div><p>Bir silecek sistemi sac, mil, plastik, kauçuk ve boya işi demek. Bu işlerin neredeyse tamamı fabrikamızın içinde yapılıyor; kalite ve termin dışarıya bağlı kalmıyor.</p></div>
+      <ul class="shop">
+        <li class="reveal"><span class="mono">01 · Pres</span><h3>Sac parçalar</h3><p>Plazma kesim, giyotin ve daire makas, eksantrik ve hidrolik preslerle tüm sac detaylar.</p></li>
+        <li class="reveal"><span class="mono">02 · Talaşlı imalat</span><h3>Mil ve pimler</h3><p>İşlem merkezi, CNC torna, puntasız taşlama ve ovalama ile hassas mekanizma parçaları.</p></li>
+        <li class="reveal"><span class="mono">03 · Kaynak</span><h3>Robotlu kaynak</h3><p>Bağlantı noktalarında tekrarlanabilir, istenen özellikte kaynak.</p></li>
+        <li class="reveal"><span class="mono">04 · Enjeksiyon</span><h3>Plastik parçalar</h3><p>Sistemin plastik detayları kendi enjeksiyon makinelerimizde.</p></li>
+        <li class="reveal"><span class="mono">05 · Yüzey</span><h3>Galvaniz ve toz boya</h3><p>Sac parçalara Cr+3 çinko kaplama, kollara dayanıklı toz boya.</p></li>
+        <li class="reveal"><span class="mono">06 · Vulkanizasyon</span><h3>Silecek lastiği</h3><p>Sistemin camla temas eden kısmı, kendi kauçuk formülümüzle.</p></li>
+        <li class="reveal"><span class="mono">07 · Kalıphane</span><h3>Kalıp ve fikstür</h3><p>Sac, plastik, kauçuk ve zamak kalıpları CNC freze ve erozyonla içeride.</p></li>
+        <li class="reveal"><span class="mono">08 · Montaj</span><h3>Montaj hattı</h3><p>Kol, süpürge ve mekanizma birleşir, paketlenir, sevke hazırlanır.</p></li>
+        <li class="reveal"><span class="mono">09 · Kalite</span><h3>Kalite sistemi</h3><p>Planlı çalışma, ilk seferde doğru üretim ve sürekli iyileştirme ilkesi.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="neden">
+    <div class="wrap">
+      <div class="head reveal"><div><span class="mono">Neden Denizler</span><h2>Otuz yılı aşkın<br>tek konu: silecek.</h2></div><p>Sac parçayla başlayan yolculuk, 2003'ten bu yana yalnızca silecek sistemlerine odaklanıyor.</p></div>
+      <div class="why">
+        <div class="reasons">
+          <div class="reveal"><h3>Komple sistem, tek muhatap</h3><p>Mekanizma, kol, süpürge, motor ve yıkama tesisatı aynı yerden; uyum sorunu tedarikçiler arasında kaybolmaz.</p></div>
+          <div class="reveal"><h3>Araca özel mühendislik</h3><p>Şartnameniz farklıysa teknik ekibimiz alternatif bir sistem çözümüyle döner.</p></div>
+          <div class="reveal"><h3>Ana sanayi ve yedek parça</h3><p>Hem seri üretim projelerine hem de yedek parça toptancı ve satıcılarına çalışıyoruz.</p></div>
+          <div class="reveal"><h3>İhracat deneyimi</h3><p>Avrupa, Orta Doğu, Kuzey Afrika ve Orta Asya'da 13 ülkeye ürün gönderdik; uluslararası yedek parça fuarlarında yer alıyoruz.</p></div>
+        </div>
+        <ol class="tl reveal" aria-label="Kilometre taşları">
+          <li><b>1990</b><span>Bursa'da, silecek sistemleri ve sac parça üretimi için kuruluş.</span></li>
+          <li><b>1994</b><span>Demirci Sanayi Bölgesi'ndeki fabrikaya taşınma.</span></li>
+          <li><b>1999</b><span>ISO 9002 kalite sistem belgesi.</span></li>
+          <li><b>2001</b><span>İlk ihracat.</span></li>
+          <li><b>2003</b><span>Kayapa'daki 6.500 m² fabrikaya geçiş; odak tamamen silecek sistemleri.</span></li>
+          <li><b>2004</b><span>Grup şirketi Das Hava Süspansiyon ile hava süspansiyon körüğü üretimi.</span></li>
+          <li><b>2005</b><span>ISO 9001 ve TS 16949 belgeleri; CNC freze ve CAD/CAM yatırımı.</span></li>
+          <li><b>2007</b><span>Silecek sistemlerinin tamamen 3B tasarım ve simülasyonla geliştirilmesi.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="iletisim">
+    <div class="wrap contact">
+      <div class="reveal">
+        <h2 style="margin-bottom:28px" data-en="Tell us about<br>your vehicle.">Aracınızı<br>anlatın.</h2>
+        <ul class="facts">
+          <li><span class="mono" data-en="Phone">Telefon</span><a href="tel:+902244932340">0224 493 23 40</a></li>
+          <li><span class="mono" data-en="Fax">Faks</span><span>0224 493 23 50</span></li>
+          <li><span class="mono" data-en="E-mail">E-posta</span><a href="mailto:denizler@denizler.com">denizler@denizler.com</a></li>
+          <li><span class="mono" data-en="Address">Adres</span><a href="https://www.google.com/maps/search/?api=1&query=Kayapa+OSB+Beyaz+Cad.+No+17+Nil%C3%BCfer+Bursa" target="_blank" rel="noopener">Kayapa OSB, Kayapa Mah. Beyaz Cad. No:17, Nilüfer / Bursa ↗</a></li>
+        </ul>
+      </div>
+      <form class="reveal" id="form">
+        <div class="row2">
+          <label><span data-en="Name / company">Ad soyad / firma</span><input name="ad" required autocomplete="name"></label>
+          <label><span data-en="Phone">Telefon</span><input name="tel" type="tel" autocomplete="tel"></label>
+        </div>
+        <div class="row2">
+          <label><span data-en="Request">Talep</span><select name="talep" id="talep"><option data-en="OEM system project">Ana sanayi sistem projesi</option><option data-en="Spare parts">Yedek parça</option><option data-en="Export / distribution">İhracat / distribütörlük</option><option data-en="Other">Diğer</option></select></label>
+          <label><span data-en="Vehicle type">Araç tipi</span><input name="arac" placeholder="ör. 12 m otobüs, traktör kabini"></label>
+        </div>
+        <label><span data-en="Wiper system (from the simulator)">Silecek sistemi (simülasyondan)</span><input name="sistem" id="formSys" value="Panoramik · 80 cm süpürge"></label>
+        <label><span data-en="Notes">Notlar</span><textarea name="not" rows="4" placeholder="Cam ölçüsü, adet, parça kodu, termin…"></textarea></label>
+        <button class="btn" type="submit"><span data-en="Prepare e-mail →">E-postayı hazırla →</span></button>
+        <small data-en="Opens your e-mail app with a prepared message; nothing is sent automatically.">E-posta uygulamanızda hazır bir mesaj açılır; otomatik gönderim yapılmaz.</small>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="big">Denizler<br><em>Otomotiv</em></p>
+    <div class="meta"><span>Denizler Otomotiv Yedek Parça Makine San. Tic. Ltd. Şti. · Kayapa OSB, Nilüfer / Bursa</span><span>© 2026</span></div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let EN = false;
+
+  /* ---- wiper geometry (metres, origin bottom-left of glass, y up) ---- */
+  const G = {W:2.4, H:1.2};
+  const SYS = {
+    klasik:{tr:'Klasik', en:'Conventional', d:['İki kol aynı yöne, paralel süpürür.','Two arms sweep in parallel, same direction.'],
+      w:[{p:[.38,.02], a:[12,142]}, {p:[1.38,.02], a:[12,142]}]},
+    tek:{tr:'Tek kol', en:'Single arm', d:['Ortadaki tek uzun kol camın büyük yayını tarar.','One central arm sweeps a wide arc.'],
+      w:[{p:[1.2,-.06], a:[168,12], k:1.25}]},
+    panto:{tr:'Pantograf', en:'Pantograph', d:['Süpürge dik kalarak yana kayar; köşeler daha iyi temizlenir.','The blade stays upright as it travels, reaching the corners.'],
+      w:[{p:[.62,-.25], a:[142,38], m:'p'}, {p:[1.78,-.25], a:[142,38], m:'p'}]},
+    pano:{tr:'Panoramik', en:'Panoramic', d:['Kollar köşelerden ortaya doğru, karşılıklı çalışır.','Arms work in opposition, from the corners towards the centre.'],
+      w:[{p:[.12,.02], a:[6,90]}, {p:[2.28,.02], a:[174,90]}]}
+  };
+  const LENS = [50,60,70,80,100];
+  let sys = 'pano', L = .8;
+  const rad = d => d*Math.PI/180;
+  const Rc = w => w.m === 'p' ? .85 : (.6*L + .1) * (w.k || 1);
+
+  function inSweep(x, y, w, a0, a1){
+    const lo = Math.min(a0,a1), hi = Math.max(a0,a1), r = Rc(w), dx = x - w.p[0], dy = y - w.p[1];
+    if (w.m === 'p'){
+      const c = dx / r; if (c < -1 || c > 1) return false;
+      const a = Math.acos(c)*180/Math.PI; if (a < lo || a > hi) return false;
+      return Math.abs(y - (w.p[1] + r*Math.sin(rad(a)))) <= L/2;
+    }
+    const d = Math.hypot(dx,dy); if (d < r - L/2 || d > r + L/2) return false;
+    let a = Math.atan2(dy,dx)*180/Math.PI; if (a < -90) a += 360;
+    return a >= lo && a <= hi;
+  }
+  function coverage(){
+    const nx = 160, ny = 80; let n = 0;
+    for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++){
+      const x = (i+.5)/nx*G.W, y = (j+.5)/ny*G.H;
+      if (SYS[sys].w.some(w => inSweep(x,y,w,w.a[0],w.a[1]))) n++;
+    }
+    return n/(nx*ny);
+  }
+  function sweptPoly(w){
+    const pts = [], r = Rc(w), N = 48, [a0,a1] = w.a;
+    const at = t => a0 + (a1-a0)*t;
+    if (w.m === 'p'){
+      for (let i = 0; i <= N; i++){ const a = rad(at(i/N)); pts.push([w.p[0]+r*Math.cos(a), w.p[1]+r*Math.sin(a)+L/2]); }
+      for (let i = N; i >= 0; i--){ const a = rad(at(i/N)); pts.push([w.p[0]+r*Math.cos(a), w.p[1]+r*Math.sin(a)-L/2]); }
+    } else {
+      for (let i = 0; i <= N; i++){ const a = rad(at(i/N)); pts.push([w.p[0]+(r+L/2)*Math.cos(a), w.p[1]+(r+L/2)*Math.sin(a)]); }
+      for (let i = N; i >= 0; i--){ const a = rad(at(i/N)); pts.push([w.p[0]+(r-L/2)*Math.cos(a), w.p[1]+(r-L/2)*Math.sin(a)]); }
+    }
+    return pts;
+  }
+
+  /* ---- canvas ---- */
+  const cv = document.getElementById('screen'), ctx = cv.getContext('2d');
+  let S = 1, cw = 0, ch = 0, dpr = 1;
+  function size(){
+    dpr = Math.min(2, devicePixelRatio || 1);
+    cw = cv.clientWidth; ch = cv.clientHeight;
+    cv.width = Math.round(cw*dpr); cv.height = Math.round(ch*dpr);
+    S = Math.min(cw/G.W, ch/G.H);
+    if (reduce) draw(0);
+  }
+  const X = x => x*S, Y = y => ch - y*S;
+  let drops = [];
+  const newDrop = () => ({x:Math.random()*G.W, y:Math.random()*G.H, r:.004 + Math.random()*Math.random()*.014, v:0});
+  function seed(){ drops = Array.from({length:320}, newDrop); }
+
+  let showArea = true;
+  const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  function draw(phase){
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    const g = ctx.createLinearGradient(0,0,0,ch); g.addColorStop(0,css('--glass2')); g.addColorStop(1,css('--glass'));
+    ctx.fillStyle = g; ctx.fillRect(0,0,cw,ch);
+    // road lights through the glass
+    ctx.fillStyle = 'rgba(255,178,26,.10)'; ctx.beginPath(); ctx.ellipse(cw*.3,ch*.78,cw*.25,ch*.05,0,0,7); ctx.fill();
+    ctx.fillStyle = 'rgba(160,200,230,.06)'; ctx.fillRect(0,ch*.74,cw,2);
+    const W = SYS[sys].w;
+    if (showArea){
+      ctx.fillStyle = css('--sweep'); ctx.strokeStyle = 'rgba(255,178,26,.45)'; ctx.lineWidth = 1; ctx.setLineDash([4,5]);
+      W.forEach(w => { ctx.beginPath(); sweptPoly(w).forEach(([x,y],i) => i ? ctx.lineTo(X(x),Y(y)) : ctx.moveTo(X(x),Y(y))); ctx.closePath(); ctx.fill(); ctx.stroke(); });
+      ctx.setLineDash([]);
+    }
+    // drops
+    const rain = css('--rain');
+    drops.forEach(d => {
+      const rr = Math.max(1, d.r*S);
+      ctx.globalAlpha = .55; ctx.fillStyle = rain; ctx.beginPath(); ctx.arc(X(d.x),Y(d.y),rr,0,7); ctx.fill();
+      ctx.globalAlpha = .9; ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(X(d.x)-rr*.35,Y(d.y)-rr*.35,rr*.3,0,7); ctx.fill();
+    });
+    ctx.globalAlpha = 1;
+    // arms + blades
+    W.forEach(w => {
+      const a = rad(w.a[0] + (w.a[1]-w.a[0])*phase), r = Rc(w), c = Math.cos(a), s = Math.sin(a);
+      const cx = w.p[0] + r*c, cy = w.p[1] + r*s;
+      ctx.lineCap = 'round';
+      ctx.strokeStyle = '#0a0f14'; ctx.lineWidth = Math.max(3, .022*S);
+      ctx.beginPath(); ctx.moveTo(X(w.p[0]),Y(w.p[1]));
+      if (w.m === 'p'){ ctx.lineTo(X(cx),Y(cy)); ctx.moveTo(X(w.p[0]+.12),Y(w.p[1])); ctx.lineTo(X(cx+.12),Y(cy)); ctx.moveTo(X(cx),Y(cy)); ctx.lineTo(X(cx+.12),Y(cy)); }
+      else ctx.lineTo(X(w.p[0]+(r-L/2)*c),Y(w.p[1]+(r-L/2)*s));
+      ctx.stroke();
+      const [b0,b1] = w.m === 'p' ? [[cx,cy-L/2],[cx,cy+L/2]] : [[w.p[0]+(r-L/2)*c,w.p[1]+(r-L/2)*s],[w.p[0]+(r+L/2)*c,w.p[1]+(r+L/2)*s]];
+      ctx.lineWidth = Math.max(4, .03*S); ctx.strokeStyle = '#05080b';
+      ctx.beginPath(); ctx.moveTo(X(b0[0]),Y(b0[1])); ctx.lineTo(X(b1[0]),Y(b1[1])); ctx.stroke();
+      ctx.lineWidth = 1.5; ctx.strokeStyle = css('--amber');
+      ctx.beginPath(); ctx.moveTo(X(b0[0]),Y(b0[1])); ctx.lineTo(X(b1[0]),Y(b1[1])); ctx.stroke();
+      ctx.fillStyle = '#05080b'; ctx.beginPath(); ctx.arc(X(w.p[0]),Y(w.p[1]),Math.max(5,.035*S),0,7); ctx.fill();
+    });
+  }
+
+  /* ---- animation ---- */
+  let t0 = performance.now(), prevPhase = 0, running = true, raf = 0, last = t0;
+  const PERIOD = 1700;
+  function frame(now){
+    const dt = Math.min(64, now - last); last = now;
+    const phase = .5 - .5*Math.cos((now - t0)/PERIOD*Math.PI*2);
+    // rain: add drops, merge-slide big ones
+    for (let k = 0; k < dt*.09; k++) if (drops.length < 420) drops.push(newDrop());
+    drops.forEach(d => { if (d.r > .013) { d.v += .00002*dt; d.y -= d.v*dt; } });
+    drops = drops.filter(d => d.y > -.02);
+    // wipe drops crossed since last frame
+    SYS[sys].w.forEach(w => {
+      const a0 = w.a[0] + (w.a[1]-w.a[0])*prevPhase, a1 = w.a[0] + (w.a[1]-w.a[0])*phase;
+      const lo = Math.min(a0,a1) - .6, hi = Math.max(a0,a1) + .6;
+      drops = drops.filter(d => !inSweep(d.x,d.y,w,lo,hi));
+    });
+    prevPhase = phase;
+    draw(phase);
+    if (running) raf = requestAnimationFrame(frame);
+  }
+  function start(){ if (reduce || raf) return; running = true; last = performance.now(); raf = requestAnimationFrame(frame); }
+  function stop(){ running = false; cancelAnimationFrame(raf); raf = 0; }
+  new IntersectionObserver(es => es.forEach(e => e.isIntersecting && !document.hidden ? start() : stop())).observe(cv);
+  document.addEventListener('visibilitychange', () => document.hidden ? stop() : start());
+
+  /* ---- controls ---- */
+  const sysBox = document.getElementById('sys'), lenBox = document.getElementById('len');
+  Object.keys(SYS).forEach(k => {
+    const b = document.createElement('button'); b.type = 'button'; b.dataset.k = k; b.textContent = SYS[k].tr;
+    b.addEventListener('click', () => { sys = k; update(); }); sysBox.appendChild(b);
+  });
+  LENS.forEach(cm => {
+    const b = document.createElement('button'); b.type = 'button'; b.dataset.cm = cm; b.textContent = cm; b.setAttribute('aria-label', cm + ' cm');
+    b.addEventListener('click', () => { L = cm/100; update(); }); lenBox.appendChild(b);
+  });
+  document.getElementById('showArea').addEventListener('change', e => { showArea = e.target.checked; if (reduce) draw(.5); });
+
+  function update(){
+    [...sysBox.children].forEach(b => b.setAttribute('aria-pressed', b.dataset.k === sys));
+    [...lenBox.children].forEach(b => b.setAttribute('aria-pressed', +b.dataset.cm === Math.round(L*100)));
+    const f = coverage(), area = f*G.W*G.H, name = EN ? SYS[sys].en : SYS[sys].tr;
+    document.getElementById('outArea').innerHTML = area.toFixed(2).replace('.', EN ? '.' : ',') + '<small> m²</small>';
+    document.getElementById('outPct').textContent = EN ? Math.round(f*100) + '%' : '%' + Math.round(f*100);
+    const n = SYS[sys].w.length;
+    document.getElementById('sysDesc').textContent = (EN ? `${n} arm${n>1?'s':''} · ` : `${n} kol · `) + SYS[sys].d[EN ? 1 : 0];
+    document.getElementById('signTxt').textContent = `${name.toLocaleUpperCase(EN ? 'en' : 'tr')} · ${Math.round(L*100)} CM`;
+    document.getElementById('formSys').value = `${name} · ${Math.round(L*100)} cm ${EN ? 'blade' : 'süpürge'}`;
+    [...sysBox.children].forEach(b => b.textContent = EN ? SYS[b.dataset.k].en : SYS[b.dataset.k].tr);
+    if (reduce){ seed(); SYS[sys].w.forEach(w => drops = drops.filter(d => !inSweep(d.x,d.y,w,w.a[0],w.a[1]))); draw(.5); }
+  }
+
+  /* ---- TR / EN ---- */
+  const langBtn = document.getElementById('lang');
+  langBtn.addEventListener('click', () => {
+    EN = !EN;
+    document.documentElement.lang = EN ? 'en' : 'tr';
+    document.querySelectorAll('[data-en]').forEach(el => {
+      if (el.dataset.tr === undefined) el.dataset.tr = el.innerHTML;
+      el.innerHTML = EN ? el.dataset.en : el.dataset.tr;
+    });
+    langBtn.textContent = EN ? 'TR' : 'EN';
+    langBtn.setAttribute('aria-label', EN ? 'Türkçeye geç' : 'Switch to English');
+    update();
+  });
+
+  seed(); size(); update();
+  addEventListener('resize', size);
+  if (reduce) draw(.5);
+
+  /* ---- reveals ---- */
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); } }), {threshold:.15});
+  document.querySelectorAll('.reveal, #track').forEach(el => io.observe(el));
+
+  /* ---- mailto form ---- */
+  document.getElementById('form').addEventListener('submit', ev => {
+    ev.preventDefault();
+    const f = new FormData(ev.target);
+    const subj = (EN ? 'Wiper system request: ' : 'Silecek sistemi talebi: ') + f.get('talep');
+    const body = (EN
+      ? `Hello,\n\nName / company: ${f.get('ad')}\nPhone: ${f.get('tel')||'-'}\nRequest: ${f.get('talep')}\nVehicle: ${f.get('arac')||'-'}\nSystem: ${f.get('sistem')}\n\nNotes:\n${f.get('not')||'-'}\n`
+      : `Merhaba,\n\nAd soyad / firma: ${f.get('ad')}\nTelefon: ${f.get('tel')||'-'}\nTalep: ${f.get('talep')}\nAraç tipi: ${f.get('arac')||'-'}\nSistem: ${f.get('sistem')}\n\nNotlar:\n${f.get('not')||'-'}\n`);
+    location.href = 'mailto:denizler@denizler.com?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
